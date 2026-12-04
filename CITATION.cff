@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "AI Citation Study: Two Sites, One Owner, Three Months"
+abstract: >-
+  A same-owner, same-window comparison of AI citation behaviour across two
+  Canadian websites. Over April 25 - July 25, 2026, Microsoft Copilot generated
+  21,700 citations between HomeCalc.ca (a purpose-built calculator site under
+  three months old) and HamiTahm.com (an ~18-month-old personal site). One grew
+  across 25+ pages; the other stayed flat on a single unrelated essay. Includes
+  a file comparing citations against actual clicks and leads.
+type: dataset
+authors:
+  - given-names: Hami
+    family-names: Tahm
+    affiliation: "Independent AI Visibility Consultant, Toronto, Canada"
+    website: "https://hamitahm.com"
+version: "1.0"
+date-released: "2026-07-28"
+license: CC-BY-4.0
+url: "https://hamitahm.com/research/"
+repository-artifact: "https://hamitahm.com/blog/ai-citation-study/dataset.csv"
+keywords:
+  - AI search
+  - generative engine optimization
+  - answer engine optimization
+  - citation analysis
+  - Microsoft Copilot
+  - AEO
+  - GEO
